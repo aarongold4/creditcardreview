@@ -491,8 +491,10 @@
    "best-buy-credit-card-vs-amazon-prime-visa.html",
    "best-cash-back-credit-cards-2026.html"
   ],
-  "status": "drafted",
-  "draft_pr": "https://github.com/aarongold4/creditcardreview/pull/7"
+  "status": "published",
+  "draft_pr": "https://github.com/aarongold4/creditcardreview/pull/7",
+  "published_url": "https://www.creditcardreview.org/amazon-prime-visa-review-2026.html",
+  "published_date": "2026-11-29"
  },
  {
   "id": "2026-11-22-2",
@@ -517,7 +519,9 @@
    "chase-ink-business-preferred-review-2026.html",
    "chase-sapphire-reserve-review-2026.html"
   ],
-  "status": "proposed"
+  "status": "published",
+  "published_url": "https://www.creditcardreview.org/chase-transfer-partners-2026.html",
+  "published_date": "2026-11-29"
  },
  {
   "id": "2026-11-22-3",
@@ -538,7 +542,9 @@
    "how-to-choose-a-business-credit-card.html",
    "amex-gold-card-review-2026.html"
   ],
-  "status": "proposed"
+  "status": "published",
+  "published_url": "https://www.creditcardreview.org/amex-business-gold-card-review-2026.html",
+  "published_date": "2026-11-29"
  },
  {
   "id": "2026-11-22-4",
@@ -563,6 +569,8 @@
    "chase-sapphire-preferred-vs-citi-strata-premier.html",
    "what-is-the-chase-5-24-rule.html"
   ],
-  "status": "proposed"
+  "status": "published",
+  "published_url": "https://www.creditcardreview.org/citi-strata-once-per-lifetime-bonus-rule.html",
+  "published_date": "2026-11-29"
  }
 ]
