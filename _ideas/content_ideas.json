@@ -572,5 +572,113 @@
   "status": "published",
   "published_url": "https://www.creditcardreview.org/citi-strata-once-per-lifetime-bonus-rule.html",
   "published_date": "2026-11-29"
+ },
+ {
+  "id": "2026-11-29-1",
+  "date": "2026-11-29",
+  "title": "Chase Freedom Flex 5% Categories for Q1 2027: Grocery Stores and Streaming",
+  "filename": "chase-freedom-flex-q1-2027-categories.html",
+  "search_phrase": "chase freedom flex q1 2027 categories",
+  "why_now": "Chase published Q1 2027 categories on the Freedom Flex page (grocery stores excl. Walmart/Target + top streaming services; activation opens Dec 15, 2026), the day after the Q4 Dec 14 deadline. Quarterly-category posts are a staple at Doctor of Credit, NerdWallet and TPG.",
+  "angle": "Short quarterly explainer: what qualifies, activation dates, the $1,500 cap math, and who should open the card now.",
+  "facts": [
+   {
+    "fact": "Q1 2027: Grocery Stores (excluding Walmart and Target) and Top Streaming Services; activate starting Dec 15, 2026; 5% on $1,500 combined, then 1%",
+    "source": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex (2026-11-29)"
+   },
+   {
+    "fact": "No FX fee since Sept 21, 2026",
+    "source": "https://media.chase.com/news/chase-freedom-flex-more-travel-value"
+   }
+  ],
+  "links": [
+   "chase-freedom-flex-review-2026.html",
+   "chase-freedom-unlimited-vs-freedom-flex.html",
+   "best-credit-cards-for-groceries-2026.html"
+  ],
+  "status": "drafted",
+  "draft_pr": "https://github.com/aarongold4/creditcardreview/pull/8"
+ },
+ {
+  "id": "2026-11-29-2",
+  "date": "2026-11-29",
+  "title": "Priority Pass 2027 Changes: What Sapphire Reserve, Amex Platinum and Venture X Cardholders Should Know",
+  "filename": "priority-pass-2027-changes.html",
+  "search_phrase": "priority pass changes 2027",
+  "why_now": "Priority Pass is raising the Prestige price ($469 now, $499 from Jan 6, 2027) and trimming perks; Upgraded Points (11/17) and others report card-issued memberships are unaffected. Our CSR review's lounge value was updated this week.",
+  "angle": "Explainer: what changes for paid vs. card-issued members, which cards include Priority Pass and guest rules. Verify each card's lounge terms on issuer pages before drafting.",
+  "facts": [
+   {
+    "fact": "Prestige $469/yr, rising to $499 on Jan 6, 2027",
+    "source": "https://upgradedpoints.com/news/priority-pass-raising-prices-cutting-perks-2027/ (2026-11-17)"
+   }
+  ],
+  "links": [
+   "chase-sapphire-reserve-review-2026.html",
+   "amex-platinum-card-review-2026.html",
+   "capital-one-venture-x-review-2026.html"
+  ],
+  "status": "proposed"
+ },
+ {
+  "id": "2026-11-29-3",
+  "date": "2026-11-29",
+  "title": "Bank of America Preferred Rewards Boost Changes: What They Mean for Customized Cash and Premium Rewards",
+  "filename": "bofa-preferred-rewards-card-boost-changes.html",
+  "search_phrase": "bank of america preferred rewards credit card boost change",
+  "why_now": "Doctor of Credit (updated 11/24) reports BofA is re-rating existing cardholders' Preferred Rewards boosts in November and new cards get lower new-tier rates. We review five BofA cards; the Customized Cash 'up to 7.5%' line is already flagged for a decision.",
+  "angle": "Explainer with the tier table from bankofamerica.com, worked examples per card, and who still benefits.",
+  "facts": [
+   {
+    "fact": "Boost changes rolling out to existing cards in November 2026",
+    "source": "Doctor of Credit (2026-11-24); confirm on bankofamerica.com before drafting"
+   }
+  ],
+  "links": [
+   "boa-customized-cash-rewards-review-2026.html",
+   "boa-premium-rewards-review-2026.html",
+   "boa-unlimited-cash-rewards-review-2026.html"
+  ],
+  "status": "proposed"
+ },
+ {
+  "id": "2026-11-29-4",
+  "date": "2026-11-29",
+  "title": "Sapphire Reserve for Business 2027: The Edit Hotel Credit Doubles to $1,000",
+  "filename": "chase-sapphire-reserve-for-business-2027-changes.html",
+  "search_phrase": "sapphire reserve for business edit credit 2027",
+  "why_now": "Research this week found reports that The Edit credit on the Sapphire Reserve for Business rises to $1,000 on Jan 1, 2027; the review and best-business list don't mention it yet. Needs issuer confirmation before drafting or updating the review.",
+  "angle": "Short change explainer plus a refreshed credit-stack value table; if confirmed, also update the review's credit totals.",
+  "facts": [
+   {
+    "fact": "The Edit credit reported to double to $1,000 from 2027-01-01",
+    "source": "unverified this run; confirm on creditcards.chase.com"
+   }
+  ],
+  "links": [
+   "chase-sapphire-reserve-for-business-review-2026.html",
+   "best-business-credit-cards-2026.html"
+  ],
+  "status": "proposed"
+ },
+ {
+  "id": "2026-11-29-5",
+  "date": "2026-11-29",
+  "title": "Expand page: add Cathay Pacific and Qantas to the Chase transfer partners guide once Chase lists them",
+  "filename": "chase-transfer-partners-2026.html",
+  "search_phrase": "chase cathay pacific qantas transfer partner",
+  "why_now": "NerdWallet and TPG (both 11/18) report Chase added Cathay Pacific and Qantas at 1:1, but Chase's own Sapphire Preferred page still shows 14 partners. Our guide is built around partner counts (Sapphire 14, Ink Preferred 13).",
+  "angle": "Update the guide and partner counts site-wide once Chase's page confirms; add sweet-spot examples for the new partners.",
+  "facts": [
+   {
+    "fact": "Cathay Pacific and Qantas reported added 11/18/2026",
+    "source": "NerdWallet + TPG (2026-11-18); Chase page not yet updated (2026-11-29)"
+   }
+  ],
+  "links": [
+   "chase-transfer-partners-2026.html",
+   "chase-sapphire-preferred-review-2026.html"
+  ],
+  "status": "proposed"
  }
 ]
