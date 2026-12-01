@@ -596,8 +596,10 @@
    "chase-freedom-unlimited-vs-freedom-flex.html",
    "best-credit-cards-for-groceries-2026.html"
   ],
-  "status": "drafted",
-  "draft_pr": "https://github.com/aarongold4/creditcardreview/pull/8"
+  "status": "published",
+  "draft_pr": "https://github.com/aarongold4/creditcardreview/pull/8",
+  "published_url": "https://www.creditcardreview.org/chase-freedom-flex-q1-2027-categories.html",
+  "published": "2026-12-01"
  },
  {
   "id": "2026-11-29-2",
@@ -618,7 +620,9 @@
    "amex-platinum-card-review-2026.html",
    "capital-one-venture-x-review-2026.html"
   ],
-  "status": "proposed"
+  "status": "published",
+  "published_url": "https://www.creditcardreview.org/priority-pass-2027-changes.html",
+  "published": "2026-12-01"
  },
  {
   "id": "2026-11-29-3",
@@ -639,7 +643,9 @@
    "boa-premium-rewards-review-2026.html",
    "boa-unlimited-cash-rewards-review-2026.html"
   ],
-  "status": "proposed"
+  "status": "published",
+  "published_url": "https://www.creditcardreview.org/bofa-preferred-rewards-card-boost-changes.html",
+  "published": "2026-12-01"
  },
  {
   "id": "2026-11-29-4",
@@ -659,7 +665,9 @@
    "chase-sapphire-reserve-for-business-review-2026.html",
    "best-business-credit-cards-2026.html"
   ],
-  "status": "proposed"
+  "status": "published",
+  "published_url": "https://www.creditcardreview.org/chase-sapphire-reserve-for-business-2027-changes.html",
+  "published": "2026-12-01"
  },
  {
   "id": "2026-11-29-5",
@@ -679,6 +687,8 @@
    "chase-transfer-partners-2026.html",
    "chase-sapphire-preferred-review-2026.html"
   ],
-  "status": "proposed"
+  "status": "published",
+  "published_url": "https://www.creditcardreview.org/chase-transfer-partners-2026.html",
+  "published": "2026-12-01"
  }
 ]
