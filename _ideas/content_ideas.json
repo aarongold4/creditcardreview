@@ -690,5 +690,100 @@
   "status": "published",
   "published_url": "https://www.creditcardreview.org/chase-transfer-partners-2026.html",
   "published": "2026-12-01"
+ },
+ {
+  "id": "2026-12-06-1",
+  "date": "2026-12-06",
+  "title": "Discover it 5% Categories for Q1 2027: Grocery, Home Improvement and Department Stores",
+  "filename": "discover-it-q1-2027-categories.html",
+  "search_phrase": "discover 5% categories q1 2027",
+  "why_now": "Capital One announced Discover's Q1 2027 categories on Dec 1, 2026, and activation is already open. NerdWallet covered it the same day. Our site only had a 'not announced yet' line, and we already have the matching Freedom Flex Q1 guide.",
+  "angle": "Categories, $1,500 cap, activate-now (not retroactive), first-year Cashback Match doubling, and how to split Q1 grocery spend with the Freedom Flex.",
+  "facts": [
+   {
+    "fact": "Q1 2027: grocery stores (excl. Walmart/Target), home improvement, department stores; Jan 1-Mar 31; $1,500 combined; activation open Dec 1",
+    "source": "https://www.capitalone.com/about/newsroom/discover-reveals-5-percent-cash-back-categories-for-q1-2027/ (2026-12-01)"
+   },
+   {
+    "fact": "$0 fee; $200 after $500 in 3 months; Cashback Match; 0% 15 months then 18.74%-28.74%",
+    "source": "https://www.discover.com/credit-cards/cash-back/it-card/ (2026-12-06)"
+   }
+  ],
+  "links": [
+   "discover-it-cash-back-review-2026.html",
+   "chase-freedom-flex-q1-2027-categories.html",
+   "discover-it-cash-back-vs-chase-freedom-flex.html",
+   "discover-capital-one-transition-guide.html"
+  ],
+  "status": "drafted",
+  "draft_pr": "https://github.com/aarongold4/creditcardreview/pull/9",
+  "draft_branch": "draft/2026-12-06-discover-it-q1-2027-categories"
+ },
+ {
+  "id": "2026-12-06-2",
+  "date": "2026-12-06",
+  "title": "Citi AAdvantage Platinum Select 2027: 80,000 Miles Now, a $150 Fee From Jan. 24",
+  "filename": "citi-aadvantage-platinum-select-2027-changes.html",
+  "search_phrase": "citi aadvantage platinum select changes 2027",
+  "why_now": "AA's Citi page now shows a limited-time 80,000 miles after $3,500 in 4 months (verified 12/6). TPG, View from the Wing and Frequent Miler (early Dec) report the fee rises from $99 to $150 on Jan 24, 2027, with new 3x/2x categories. We list the card on best-airline only.",
+  "angle": "Apply-now math on the elevated offer vs. the higher 2027 fee; which existing cardholders should keep, downgrade or cancel at renewal.",
+  "facts": [
+   {
+    "fact": "80,000 miles after $3,500 in 4 months; $0 first year then $99",
+    "source": "https://creditcards.aa.com/citi-platinum-card-american-airlines-wand/?tab=a (2026-12-06)"
+   },
+   {
+    "fact": "Fee to $150 and new earn categories from 2027-01-24 (reported; confirm on Citi/AA before writing)",
+    "source": "TPG 2026-12-02; maxworth.app 2026-12-02"
+   }
+  ],
+  "links": [
+   "best-airline-credit-cards-2026.html"
+  ],
+  "status": "proposed"
+ },
+ {
+  "id": "2026-12-06-3",
+  "date": "2026-12-06",
+  "title": "Expand page: rewrite the Southwest Companion Pass 2027 guide after the Dec. 14 application cutoff",
+  "filename": "southwest-companion-pass-2027-changes.html",
+  "search_phrase": "southwest companion pass 2027 credit card",
+  "why_now": "Southwest moved the grandfathering cutoff from Dec 2 to Dec 14, 2026 (apply-by), and the elevated card offers end the same day. From Dec 15 the page's 'what to do before' framing goes stale.",
+  "angle": "After Dec 14: explain the 2027 earned-status Companion Pass path (Platinum 140K TQP / 100 flights, 3-trip milestone at 95K / 75 flights), what grandfathered applicants must still do, and re-verify post-promo Southwest offers.",
+  "facts": [
+   {
+    "fact": "Apply on or before Dec 14, 2026 and be approved to count the welcome bonus",
+    "source": "https://www.southwest.com/rapid-rewards/2027/faq/ (2026-12-06)"
+   },
+   {
+    "fact": "Extended offer ends 12/14/26",
+    "source": "https://www.southwest.com/rapid-rewards/partners/credit-cards/consumer-cards/ (2026-12-06)"
+   }
+  ],
+  "links": [
+   "southwest-companion-pass-2027-changes.html",
+   "southwest-rapid-rewards-plus-vs-chase-sapphire-preferred.html",
+   "best-airline-credit-cards-2026.html"
+  ],
+  "status": "proposed"
+ },
+ {
+  "id": "2026-12-06-4",
+  "date": "2026-12-06",
+  "title": "Chase Slate Review 2026: 21 Months at 0% on Purchases and Balance Transfers",
+  "filename": "chase-slate-review-2026.html",
+  "search_phrase": "chase slate credit card review",
+  "why_now": "Chase now sells the card as 'Slate' (the Slate Edge URL is gone) with 0% for 21 months on purchases and transfers, a 5% ($5 min) transfer fee and 18.49%-28.49% after (Chase pricing, 12/6). It is our #2 balance-transfer pick but has no review page.",
+  "angle": "Head-to-head with the Wells Fargo Reflect now that both charge 5%; who should pick Slate (Chase relationship, 5/24 caveat).",
+  "facts": [
+   {
+    "fact": "0% 21 months purchases + BT; BT fee $5 or 5%; 18.49%-28.49%; $0 fee; 3% FX",
+    "source": "https://creditcards.chase.com/balance-transfer-credit-cards/slate + Pricing & Terms LGC65339 (2026-12-06)"
+   }
+  ],
+  "links": [
+   "best-balance-transfer-credit-cards-2026.html"
+  ],
+  "status": "proposed"
  }
 ]
