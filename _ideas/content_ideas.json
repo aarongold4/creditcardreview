@@ -812,9 +812,11 @@
       "best-flat-rate-cash-back-credit-cards-2026.html",
       "citi-double-cash-review-2026.html"
     ],
-    "status": "drafted",
+    "status": "published",
     "draft_pr": "https://github.com/aarongold4/creditcardreview/pull/10",
-    "draft_branch": "draft/2026-12-14-ebay-world-elite-mastercard-review"
+    "draft_branch": "draft/2026-12-14-ebay-world-elite-mastercard-review",
+    "published_url": "https://www.creditcardreview.org/ebay-world-elite-mastercard-review-2026.html",
+    "published_date": "2026-12-14"
   },
   {
     "id": "2026-12-14-2",
@@ -835,7 +837,9 @@
       "discover-it-student-cash-back-review-2026.html",
       "how-to-choose-your-first-credit-card.html"
     ],
-    "status": "proposed"
+    "status": "published",
+    "published_url": "https://www.creditcardreview.org/capital-one-student-card-100-offers.html",
+    "published_date": "2026-12-14"
   },
   {
     "id": "2026-12-14-3",
@@ -856,7 +860,9 @@
       "delta-skymiles-reserve-review-2026.html",
       "delta-skymiles-platinum-vs-reserve.html"
     ],
-    "status": "proposed"
+    "status": "published",
+    "published_url": "https://www.creditcardreview.org/delta-companion-certificate-guide.html",
+    "published_date": "2026-12-14"
   },
   {
     "id": "2026-12-14-4",
@@ -877,6 +883,8 @@
       "chase-sapphire-reserve-vs-amex-platinum.html",
       "priority-pass-2027-changes.html"
     ],
-    "status": "proposed"
+    "status": "published",
+    "published_url": "https://www.creditcardreview.org/amex-centurion-lounge-locations-2026.html",
+    "published_date": "2026-12-14"
   }
 ]

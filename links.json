@@ -141,6 +141,13 @@
     "url": "https://www.capitalone.com/credit-cards/savor-student/",
     "official_url": "https://www.capitalone.com/credit-cards/savor-student/"
   },
+  "capital-one-quicksilver-student": {
+    "name": "Capital One Quicksilver Student Cash Rewards Credit Card",
+    "issuer": "Capital One",
+    "affiliate_network": "CJ",
+    "url": "https://www.capitalone.com/credit-cards/quicksilver-student/",
+    "official_url": "https://www.capitalone.com/credit-cards/quicksilver-student/"
+  },
   "capital-one-venture": {
     "name": "Capital One Venture Rewards Credit Card",
     "issuer": "Capital One",
@@ -532,5 +539,12 @@
     "affiliate_network": "CJ",
     "url": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
     "official_url": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card"
+  },
+  "ebay-world-elite-mastercard": {
+    "name": "eBay World Elite Mastercard",
+    "issuer": "Comenity Capital Bank (Bread Financial)",
+    "affiliate_network": "",
+    "url": "https://www.ebay.com/ebay-mastercard",
+    "official_url": "https://www.ebay.com/ebay-mastercard"
   }
 }
