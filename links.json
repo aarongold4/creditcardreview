@@ -532,5 +532,12 @@
     "affiliate_network": "CJ",
     "url": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
     "official_url": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card"
+  },
+  "ebay-world-elite-mastercard": {
+    "name": "eBay World Elite Mastercard",
+    "issuer": "Comenity Capital Bank (Bread Financial)",
+    "affiliate_network": "",
+    "url": "https://www.ebay.com/ebay-mastercard",
+    "official_url": "https://www.ebay.com/ebay-mastercard"
   }
 }
