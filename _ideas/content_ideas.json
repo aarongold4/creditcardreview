@@ -769,8 +769,9 @@
       "southwest-rapid-rewards-plus-vs-chase-sapphire-preferred.html",
       "best-airline-credit-cards-2026.html"
     ],
-    "status": "proposed",
-    "skip_note": "2026-12-07 publish run: skipped; this rewrite is meant for after the Dec 14, 2026 cutoff."
+    "status": "discarded",
+    "skip_note": "2026-12-07 publish run: skipped; this rewrite is meant for after the Dec 14, 2026 cutoff.",
+    "discard_note": "2026-12-27 audit: no longer needed. The weekly audit rewrote southwest-companion-pass-2027-changes.html in place (closed Dec 14 window, current 50K/55K/60K Chase offers, retitled \"What Cardholders Need to Know\")."
   },
   {
     "id": "2026-12-06-4",
@@ -886,5 +887,103 @@
     "status": "published",
     "published_url": "https://www.creditcardreview.org/amex-centurion-lounge-locations-2026.html",
     "published_date": "2026-12-14"
+  },
+  {
+    "id": "2026-12-27-1",
+    "date": "2026-12-27",
+    "title": "Capital One Venture X Business Review 2026: Is the Up-to-300,000-Mile Offer Worth $120,000 of Spend?",
+    "filename": "capital-one-venture-x-business-review-2026.html",
+    "search_phrase": "capital one venture x business",
+    "why_now": "Capital One's card page (read 12/27) shows a limited-time offer: 150,000 miles after $40,000 plus another 150,000 after $120,000 in 4 months, plus a $1,000 travel credit, no end date. TPG (12/14) covers the same offer. The site has no Venture X Business page.",
+    "angle": "Who can actually hit $30,000 a month; Tier 1 vs Tier 2 math; vs Sapphire Reserve for Business, Ink Business Preferred, Amex Business Gold and the personal Venture X.",
+    "facts": [
+      {
+        "fact": "150K after $40K + 150K after $120K in first 4 months; $1,000 travel credit at $120K, expires 16 months after opening; $395; $300 annual credit; 10K anniversary miles; 2X / 10X / 5X; no FTF; free employee cards",
+        "source": "https://www.capitalone.com/small-business/credit-cards/venture-x-business/ (2026-12-27)"
+      },
+      {
+        "fact": "Up to 300,000 miles + $1,000 travel credit",
+        "source": "https://thepointsguy.com/news/capital-one-venture-x-business-card-current-offer (2026-12-14)"
+      }
+    ],
+    "links": [
+      "capital-one-venture-x-review-2026.html",
+      "chase-sapphire-reserve-for-business-review-2026.html",
+      "chase-ink-business-preferred-review-2026.html",
+      "best-business-credit-cards-2026.html"
+    ],
+    "status": "drafted",
+    "draft_pr": "https://github.com/aarongold4/creditcardreview/pull/11"
+  },
+  {
+    "id": "2026-12-27-2",
+    "date": "2026-12-27",
+    "title": "Chase Freedom Flex 5% Categories for Q2 2027: Gas Stations, EV Charging, Transit and Live Entertainment",
+    "filename": "chase-freedom-flex-q2-2027-categories.html",
+    "search_phrase": "chase freedom flex q2 2027",
+    "why_now": "Chase's Freedom Flex page (read 12/27) already lists Q2 2027: gas stations, public transit, EV charging and live entertainment, with activation from March 15, 2027. NerdWallet covered it 12/15. Our Q1 2027 page was the template and is now updated with the March 14 Q1 deadline.",
+    "angle": "Same format as the Q1 page: what counts, $1,500 cap and $75 max, activation window, stacking with Sapphire, vs Discover it's Q2 when announced. Publish in March before activation opens.",
+    "facts": [
+      {
+        "fact": "Q2 2027: gas stations, public transit, EV charging, live entertainment; activation from March 15, 2027",
+        "source": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex (2026-12-27); https://www.nerdwallet.com/credit-cards/news/chase-bonus-categories-q2-2027 (2026-12-15)"
+      }
+    ],
+    "links": [
+      "chase-freedom-flex-q1-2027-categories.html",
+      "chase-freedom-flex-review-2026.html",
+      "best-credit-cards-for-gas-2026.html"
+    ],
+    "status": "proposed"
+  },
+  {
+    "id": "2026-12-27-3",
+    "date": "2026-12-27",
+    "title": "Southwest Credit Cards in 2027: Is Any of Them Still Worth It After the Companion Pass Change?",
+    "filename": "southwest-credit-cards-2027.html",
+    "search_phrase": "best southwest credit card 2027",
+    "why_now": "The elevated offers ended Dec 14. Chase now shows Plus 50,000 after $1,000 ($99), Premier 55,000 after $1,500 ($149), Priority 60,000 after $2,000 ($229). From Jan 1, 2027 card bonuses no longer count toward the Companion Pass; Platinum (140,000 TQPs or 100 flights) brings unlimited Companion Pass trips.",
+    "angle": "Card-by-card value under the 2027 rules (free bags, anniversary points, Extra Legroom on Priority, 10K TQP boost) vs Sapphire Preferred transfers to Southwest.",
+    "facts": [
+      {
+        "fact": "Plus 50K/$1K $99; Premier 55K/$1.5K $149; Priority 60K/$2K $229",
+        "source": "creditcards.chase.com Southwest card pages (2026-12-27)"
+      },
+      {
+        "fact": "2027 rules: Platinum 140K TQPs or 100 flights; 95K TQPs or 75 flights = 3 Companion Pass trips; card earns 1 TQP per $1",
+        "source": "https://www.southwest.com/rapid-rewards/2027/whats-changing/ (2026-12-27)"
+      }
+    ],
+    "links": [
+      "southwest-companion-pass-2027-changes.html",
+      "southwest-rapid-rewards-plus-vs-chase-sapphire-preferred.html",
+      "best-airline-credit-cards-2026.html"
+    ],
+    "status": "proposed"
+  },
+  {
+    "id": "2026-12-27-4",
+    "date": "2026-12-27",
+    "title": "Credit Card APRs After the December 2026 Rate Increase: Which Issuers Have Repriced",
+    "filename": "credit-card-apr-changes-december-2026.html",
+    "search_phrase": "credit card apr increase december 2026",
+    "why_now": "This week's audit found issuer pages repriced by 0.25 points: every Discover card (e.g. it Cash Back now 18.99%-28.99%), Wells Fargo Active Cash and Reflect, Harley-Davidson Visa (17.99%-30.99%), and Amex Blue Cash cards at 19.99%-28.99% per outlets. Others (Chase Freedom, BofA, Capital One student cards) show no change yet.",
+    "angle": "Table of card APRs before/after from issuer pages, what a 0.25-point move costs on a $5,000 balance, and the 0% intro cards that sidestep it. Re-verify every APR on issuer pages before writing.",
+    "facts": [
+      {
+        "fact": "Discover APRs +0.25 (it Cash Back 18.99%-28.99%, Chrome/Miles 17.99%-26.99%, Student 16.99%-25.99%, Secured 29.49%)",
+        "source": "discover.com card pages (2026-12-27)"
+      },
+      {
+        "fact": "Wells Fargo Active Cash 18.99%/24.99%/28.99%; Reflect 17.99%/24.49%/28.74%",
+        "source": "creditcards.wellsfargo.com (2026-12-27)"
+      }
+    ],
+    "links": [
+      "best-balance-transfer-credit-cards-2026.html",
+      "discover-it-cash-back-review-2026.html",
+      "wells-fargo-active-cash-review-2026.html"
+    ],
+    "status": "proposed"
   }
 ]
