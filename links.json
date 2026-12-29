@@ -162,6 +162,13 @@
     "url": "https://www.capitalone.com/credit-cards/venture-x/",
     "official_url": "https://www.capitalone.com/credit-cards/venture-x/"
   },
+  "capital-one-venture-x-business": {
+    "name": "Capital One Venture X Business",
+    "issuer": "Capital One",
+    "affiliate_network": "CJ",
+    "url": "https://www.capitalone.com/small-business/credit-cards/venture-x-business/",
+    "official_url": "https://www.capitalone.com/small-business/credit-cards/venture-x-business/"
+  },
   "chase-amazon-prime-visa": {
     "name": "Amazon Prime Visa",
     "issuer": "Chase",
@@ -497,6 +504,20 @@
     "affiliate_network": "",
     "url": "https://www.samsclub.com/credit",
     "official_url": "https://www.samsclub.com/credit"
+  },
+  "southwest-plus": {
+    "name": "Southwest Rapid Rewards Plus Credit Card",
+    "issuer": "Chase",
+    "affiliate_network": "CJ",
+    "url": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+    "official_url": "https://creditcards.chase.com/travel-credit-cards/southwest/plus"
+  },
+  "southwest-premier": {
+    "name": "Southwest Rapid Rewards Premier Credit Card",
+    "issuer": "Chase",
+    "affiliate_network": "CJ",
+    "url": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+    "official_url": "https://creditcards.chase.com/travel-credit-cards/southwest/premier"
   },
   "southwest-priority": {
     "name": "Southwest Rapid Rewards Priority Credit Card",

@@ -912,8 +912,10 @@
       "chase-ink-business-preferred-review-2026.html",
       "best-business-credit-cards-2026.html"
     ],
-    "status": "drafted",
-    "draft_pr": "https://github.com/aarongold4/creditcardreview/pull/11"
+    "status": "published",
+    "draft_pr": "https://github.com/aarongold4/creditcardreview/pull/11",
+    "published_url": "https://www.creditcardreview.org/capital-one-venture-x-business-review-2026.html",
+    "published": "2026-12-29"
   },
   {
     "id": "2026-12-27-2",
@@ -934,7 +936,9 @@
       "chase-freedom-flex-review-2026.html",
       "best-credit-cards-for-gas-2026.html"
     ],
-    "status": "proposed"
+    "status": "published",
+    "published_url": "https://www.creditcardreview.org/chase-freedom-flex-q2-2027-categories.html",
+    "published": "2026-12-29"
   },
   {
     "id": "2026-12-27-3",
@@ -959,7 +963,9 @@
       "southwest-rapid-rewards-plus-vs-chase-sapphire-preferred.html",
       "best-airline-credit-cards-2026.html"
     ],
-    "status": "proposed"
+    "status": "published",
+    "published_url": "https://www.creditcardreview.org/southwest-credit-cards-2027.html",
+    "published": "2026-12-29"
   },
   {
     "id": "2026-12-27-4",
@@ -984,6 +990,8 @@
       "discover-it-cash-back-review-2026.html",
       "wells-fargo-active-cash-review-2026.html"
     ],
-    "status": "proposed"
+    "status": "published",
+    "published_url": "https://www.creditcardreview.org/credit-card-apr-changes-december-2026.html",
+    "published": "2026-12-29"
   }
 ]
